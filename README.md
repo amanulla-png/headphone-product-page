@@ -1,11 +1,11 @@
-# Auralis headphone product page
+# Crossbeats Roar Elite product page
 
 A responsive, single-page headphone storefront published with GitHub Pages. Product copy, pricing, images, and specifications in `index.html` are sample details: replace them with your real product information before sharing the page with customers.
 
 ## Edit the page
 
 1. Open `index.html` and choose **Edit this file** (pencil icon) on GitHub.
-2. Replace the Auralis brand, headphone name, description, price, discount, features, review count, and specifications with your own details.
+2. The page is set up with the Crossbeats brand, Roar Elite product name, ₹12,999 MRP, and ₹4,499 selling price. Update the description, features, review count, and specifications as needed.
 3. Replace the three Unsplash image URLs in the gallery and in the `imageUrls` array with images you own or have permission to use. Keep the image order the same.
 4. Commit the change to `main`. GitHub Pages will republish the website automatically once Pages is enabled.
 
