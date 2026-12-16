@@ -7,12 +7,18 @@ A responsive, single-page headphone storefront published with GitHub Pages. Prod
 1. Open `index.html` and choose **Edit this file** (pencil icon) on GitHub.
 2. Replace the Auralis brand, headphone name, description, price, discount, features, review count, and specifications with your own details.
 3. Replace the three Unsplash image URLs in the gallery and in the `imageUrls` array with images you own or have permission to use. Keep the image order the same.
-4. Commit the change to `main`. GitHub Pages will republish the website automatically.
+4. Commit the change to `main`. GitHub Pages will republish the website automatically once Pages is enabled.
 
 You can edit from a computer or use GitHub's web editor; no coding setup is needed for text and image URL changes. The Add to bag and Buy now buttons are demo interactions only. Connect a checkout provider before taking orders. The sample reviews, product claims, and delivery information are not verified and should be replaced with accurate details.
 
-## Deployment
+## Publish the site
 
-The workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages whenever changes are pushed to `main`. The public site will be available at:
+One-time setup is required because the current GitHub session cannot enable Pages for this repository:
 
-`https://amanulla-png.github.io/headphone-product-page/`
+1. Open **Settings → Pages** in this repository: https://github.com/amanulla-png/headphone-product-page/settings/pages
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open the **Actions** tab and run **Deploy static site to GitHub Pages** (or push a new commit to `main`).
+
+After the workflow succeeds, the public site URL is:
+
+https://amanulla-png.github.io/headphone-product-page/
