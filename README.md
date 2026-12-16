@@ -5,11 +5,11 @@ A responsive, single-page headphone storefront published with GitHub Pages. Prod
 ## Edit the page
 
 1. Open `index.html` and choose **Edit this file** (pencil icon) on GitHub.
-2. The page is set up with the Crossbeats brand, Roar Elite product name, ₹12,999 MRP, and ₹4,499 selling price. Update the description, features, review count, and specifications as needed.
-3. Replace the three Unsplash image URLs in the gallery and in the `imageUrls` array with images you own or have permission to use. Keep the image order the same.
+2. The page is set up with the Crossbeats brand, Roar Elite product name, ₹12,999 MRP, and ₹4,499 selling price. Update the description, features, review count, specifications, and FAQ answers as needed.
+3. Replace the five sample Unsplash image URLs in the scrollable image tiles, PDP thumbnails, and `imageUrls` array with product photos you own or have permission to use. Keep the image order the same.
 4. Commit the change to `main`. GitHub Pages will republish the website automatically once Pages is enabled.
 
-You can edit from a computer or use GitHub's web editor; no coding setup is needed for text and image URL changes. The Add to bag and Buy now buttons are demo interactions only. Connect a checkout provider before taking orders. The sample reviews, product claims, and delivery information are not verified and should be replaced with accurate details.
+You can edit from a computer or use GitHub's web editor; no coding setup is needed for text and image URL changes. The scrollable image tiles and PDP thumbnails both change the large product photo. The Add to bag and Buy now buttons are demo interactions only. Connect a checkout provider before taking orders. The sample photos, reviews, product claims, FAQ answers, and delivery information are not verified and should be replaced with accurate details.
 
 ## Publish the site
 
